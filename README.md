@@ -1,6 +1,8 @@
 # Sims 4 Mod-Updater
 **Published by [tessmann.dev](https://tessmann.dev)**
 
+![Sims 4 Mod-Updater GUI](assets/preview.png)
+
 [🇬🇧 English Version](#english) | [🇩🇪 Deutsche Version](#deutsch)
 
 ---

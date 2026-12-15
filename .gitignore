@@ -1,0 +1,15 @@
+﻿config.json
+browser_profil/
+Archiv/
+Downloads_Neu/
+Backup_Alt*/
+mods_export.csv
+Manuell_Pruefen.html
+*.log
+*.txt
+__pycache__/
+
+build/
+dist/
+Release/
+*.spec
